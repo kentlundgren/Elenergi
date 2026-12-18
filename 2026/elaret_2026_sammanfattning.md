@@ -1,8 +1,16 @@
 # Elåret 2026 i Sverige, jämfört med 2025
 
-Version 1.0 · 2026-12-18 · Kent Lundgren
+Version 1.1 · 2026-12-18 · Kent Lundgren
 
 Siffrorna kommer från de angivna källorna. Summeringar av timdata är egna beräkningar och är inte kvalitetssäkrade. Kontrollera mot källan före återanvändning.
+
+## Bakgrund
+
+Det var Edward Jobsons inlägg på LinkedIn ([Jobson, 2026](https://lnkd.in/p/e-JJ2ntd)) som gav mig inspiration att titta närmare på elåret 2026, både hur elen produceras och hur den används.
+
+![Stapeldiagram: Sveriges elproduktion per kraftslag 2025 och 2026. Vattenkraft 68,4 och 63,5 TWh, vindkraft 38,8 och 43,2, kärnkraft 44,6 och 38,7, övrigt 5,8 och 7,8, solel 2,28 och 2,84. Summa 160 och 156 TWh.](./Elaret_2026_01.jpg)
+
+*Bild: Elfakta i Europa, ur Jobsons inlägg (2026). Staplarna för 2025 visar kalenderåret. Staplarna för 2026 motsvarar enligt min kontrollräkning ungefär de senaste tolv månaderna. Därför skiljer sig siffrorna något från tabellerna nedan, där båda perioderna är löpande årstal.*
 
 ## Kort sagt
 
@@ -98,5 +106,7 @@ Källa: Fraunhofer ISE (2026). Nettoexporten avser elhandel över gränserna. Pr
 Energiföretagen Sverige (2026) Kraftläget i Sverige, vecka 48. Tillgänglig på: <https://www.energiforetagen.se/globalassets/energiforetagen/statistik/kraftlaget/aktuellt-kraftlage-sverige-veckorapport.pdf> (Hämtad: 18 december 2026). *(Branschens veckorapport med summor för 52 veckor, används för att pröva timdata. Adressen visar alltid den senaste veckan.)*
 
 Fraunhofer ISE (2026) Energy-Charts API: public power, Sweden. Tillgänglig på: <https://api.energy-charts.info/public_power?country=se&start=2026-01-01&end=2026-12-18> (Hämtad: 18 december 2026). *(Timdata per kraftslag, användning och handel, underlag för årssummor och medeleffekt. Data för 2024 och 2025 kommer från samma tjänst.)*
+
+Jobson, E. (2026) Elåret 2026: Sveriges elproduktion per kraftslag, 2025 och 2026. LinkedIn-inlägg med bild från Elfakta i Europa. Tillgänglig på: <https://lnkd.in/p/e-JJ2ntd>. *(Inlägget som inspirerade till sammanställningen. Bilden jämför elproduktionen per kraftslag 2025 och 2026.)*
 
 Svenska kraftnät (2026) Tuff vinter för elförsörjningen, men lugnt driftläge för stamnätet. 20 mars. Tillgänglig på: <https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/tuff-vinter-for-elforsorjningen-men-lugnt-driftlage-for-stamnatet/> (Hämtad: 18 december 2026). *(Anger tidpunkt, förbrukning och importnetto för vinterns topplasttimme.)*
