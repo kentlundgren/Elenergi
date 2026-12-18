@@ -1,6 +1,6 @@
 # Elenergi
 
-Version 1.4 · 2026-12-18 · Kent Lundgren
+Version 1.5 · 2026-12-18 · Kent Lundgren
 
 Sammanställningar om Sveriges elenergiförsörjning och, längre fram, elenergianvändning. Siffrorna kommer från de källor som anges i varje dokument. Egna summeringar är inte kvalitetssäkrade, så kontrollera mot källan före återanvändning.
 
@@ -9,6 +9,7 @@ Sammanställningar om Sveriges elenergiförsörjning och, längre fram, elenergi
 | Fil eller mapp | Beskrivning |
 |---|---|
 | [2026/](./2026/) | Elåret 2026 jämfört med 2025: [sammanfattning](./2026/elaret_2026_sammanfattning.md) och [diagram](./2026/Elaret_2026_01.jpg) |
+| [reservkraft/](./reservkraft/) | [När startar reservkraftverk?](./reservkraft/nar_startar_reservkraftverk.md) Karlshamnsverket, övriga reserver och gränsen 200 EUR/MWh |
 | [CLAUDE.md](./CLAUDE.md) | Arbetsregler: begrepp, perioder, källor och arbetsgång |
 | [AGENTS.md](./AGENTS.md) | Vägvisare till CLAUDE.md för andra AI-verktyg |
 
