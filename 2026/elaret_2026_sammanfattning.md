@@ -6,7 +6,7 @@ Siffrorna kommer från de angivna källorna. Summeringar av timdata är egna ber
 
 ## Bakgrund
 
-Det var Edward Jobsons inlägg på LinkedIn ([Jobson, 2026](https://lnkd.in/p/e-JJ2ntd)) som gav mig inspiration att titta närmare på elåret 2026, både hur elen produceras och hur den används.
+Det var Edward Jobsons inlägg på LinkedIn ([Jobson, 2026](https://lnkd.in/p/e-JJ2ntd)) som gav mig inspiration att titta närmare på Sveriges elenergiförsörjning 2026.
 
 ![Stapeldiagram: Sveriges elproduktion per kraftslag 2025 och 2026. Vattenkraft 68,4 och 63,5 TWh, vindkraft 38,8 och 43,2, kärnkraft 44,6 och 38,7, övrigt 5,8 och 7,8, solel 2,28 och 2,84. Summa 160 och 156 TWh.](./Elaret_2026_01.jpg)
 
