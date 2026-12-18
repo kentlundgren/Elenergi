@@ -1,8 +1,15 @@
 # CLAUDE.md – Elenergi
 
-Version 1.0 · 2026-12-18 · Kent Lundgren
+Version 1.1 · 2026-12-18 · Kent Lundgren
 
 Arbetsregler för repot Elenergi: Sveriges elenergiförsörjning och, längre fram, elenergianvändning. Den här filen är originalet. Gör ändringar här och höj versionsnumret.
+
+## Mappen och Claude-projektet
+
+- **Mappen** är den här mappen på Kents dator: `C:\Users\kentl\OneDrive\AI\Cursor\Intressen\Elenergi`. Den är kopplad till GitHub-repot `kentlundgren/Elenergi`.
+- **Projektet** är Claude-projektet i molnet, [Elenergi (Claude moln projekt)](https://claude.ai/project/01a288b1-d10f-74bb-a281-163d75d664e0), med chattar, projektinstruktioner, dokument och minne. Där pekar dokumentet `claude/om-projektet.md` tillbaka hit.
+- De två synkas inte. Säg alltid i vilken av dem en fil eller ändring hamnade.
+- Uppdelningen följer regel 18 i Kents skill `kent-meta-regler` (claude.ai → Anpassning → Skills → kent-meta-regler).
 
 ## Begrepp
 

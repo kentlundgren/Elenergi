@@ -1,6 +1,6 @@
 # Elenergi
 
-Version 1.1 · 2026-12-18 · Kent Lundgren
+Version 1.2 · 2026-12-18 · Kent Lundgren
 
 Sammanställningar om Sveriges elenergiförsörjning och, längre fram, elenergianvändning. Siffrorna kommer från de källor som anges i varje dokument. Egna summeringar är inte kvalitetssäkrade, så kontrollera mot källan före återanvändning.
 
@@ -21,6 +21,12 @@ Sammanställningar om Sveriges elenergiförsörjning och, längre fram, elenergi
 | **Uppdateras när** | En fil sparas | Kent pushar från Cursor | Kent chattar eller ändrar i projektet |
 
 Mappen och repot på GitHub innehåller **samma filer** och hålls lika med push och pull. Claude-projektet är **något annat** och synkas inte med någon av dem. En chatt i projektet når mappen bara när den är kopplad till chatten.
+
+Uppdelningen följer **regel 18, "Claude-molnprojekt och lokal mapp om samma sak"**, i Kents egen skill `kent-meta-regler` (claude.ai → Anpassning → Skills → kent-meta-regler). Regeln finns för att hålla isär mappar på datorn och Claude-projekt i molnet:
+
+- **"Mappen"** betyder alltid den lokala mappen, och **"projektet"** betyder alltid Claude-projektet i molnet.
+- Claude-projektet får tillägget "(Claude moln projekt)" i namnet. Mappen behåller sitt namn.
+- Båda hänvisar till varandra: [CLAUDE.md](./CLAUDE.md) i mappen och `claude/om-projektet.md` i projektet.
 
 ## Så går en ändring från datorn till GitHub
 
