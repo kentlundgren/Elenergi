@@ -1,6 +1,6 @@
 # Elenergi
 
-Version 1.3 · 2026-12-18 · Kent Lundgren
+Version 1.4 · 2026-12-18 · Kent Lundgren
 
 Sammanställningar om Sveriges elenergiförsörjning och, längre fram, elenergianvändning. Siffrorna kommer från de källor som anges i varje dokument. Egna summeringar är inte kvalitetssäkrade, så kontrollera mot källan före återanvändning.
 
@@ -11,6 +11,10 @@ Sammanställningar om Sveriges elenergiförsörjning och, längre fram, elenergi
 | [2026/](./2026/) | Elåret 2026 jämfört med 2025: [sammanfattning](./2026/elaret_2026_sammanfattning.md) och [diagram](./2026/Elaret_2026_01.jpg) |
 | [CLAUDE.md](./CLAUDE.md) | Arbetsregler: begrepp, perioder, källor och arbetsgång |
 | [AGENTS.md](./AGENTS.md) | Vägvisare till CLAUDE.md för andra AI-verktyg |
+
+## Relaterade repon
+
+- [Vindkraft](https://github.com/kentlundgren/Vindkraft): vindkraftens ekonomi, med en [interaktiv vindkraftskalkyl](https://kentlundgren.github.io/Vindkraft/vindkraftskalkyl/). Elenergi handlar om elsystemet som helhet, Vindkraft om vad vindkraften kostar och ger.
 
 ## Tre ställen för Elenergi
 

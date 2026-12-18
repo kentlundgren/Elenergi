@@ -1,6 +1,6 @@
 # CLAUDE.md – Elenergi
 
-Version 1.1 · 2026-12-18 · Kent Lundgren
+Version 1.2 · 2026-12-18 · Kent Lundgren
 
 Arbetsregler för repot Elenergi: Sveriges elenergiförsörjning och, längre fram, elenergianvändning. Den här filen är originalet. Gör ändringar här och höj versionsnumret.
 
@@ -38,6 +38,17 @@ Arbetsregler för repot Elenergi: Sveriges elenergiförsörjning och, längre fr
 | [Svenska kraftnät](https://www.svk.se/om-kraftsystemet/kraftsystemdata/elstatistik/) | Elstatistik och topplasttimmen | Källa för topplast och importnetto under den timmen. |
 
 Två källor som bygger på samma data räknas som en. Energy-Charts bygger sannolikt på ENTSO-E (egen slutsats, siffrorna för 2025 är lika), så den prövar räkningen men inte nivån. Jämför nivån med Energiföretagen eller SCB.
+
+## Relaterade repon
+
+Varje repo äger sitt ämne. Hänvisa till det andra repot, kopiera inte därifrån.
+
+**Vindkraft** äger vindkraftens ekonomi. Läs där vid frågor om lönsamhet, LCOE (Levelized Cost of Energy, kostnad per producerad energimängd), nätkostnader, ersättning till närboende eller projektkandidater. Vindkraftens produktion (TWh) och effekt (MW) i elsystemet hör hemma här i Elenergi.
+
+- Kalkyler: [startsidan för vindkraftskalkylen](https://kentlundgren.github.io/Vindkraft/vindkraftskalkyl/)
+- Repo: [kentlundgren/Vindkraft](https://github.com/kentlundgren/Vindkraft). Läs `CLAUDE.md` och `AGENTS.md` där först.
+- Lokal sökväg: `C:\Users\kentl\OneDrive\AI\Cursor\Intressen\Vindkraft`
+- Kalkylens resultat bygger på valda antaganden. Ange dem, och hänvisa till grundkällan för fakta.
 
 ## Arbetsgång när en uppgift eller bild granskas
 
