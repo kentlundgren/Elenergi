@@ -1,6 +1,6 @@
 # Elenergi
 
-Version 1.0 · 2026-12-18 · Kent Lundgren
+Version 1.1 · 2026-12-18 · Kent Lundgren
 
 Sammanställningar om Sveriges elenergiförsörjning och, längre fram, elenergianvändning. Siffrorna kommer från de källor som anges i varje dokument. Egna summeringar är inte kvalitetssäkrade, så kontrollera mot källan före återanvändning.
 
@@ -11,9 +11,9 @@ Sammanställningar om Sveriges elenergiförsörjning och, längre fram, elenergi
 | [2026/](./2026/) | Elåret 2026 jämfört med 2025: [sammanfattning](./2026/elaret_2026_sammanfattning.md) och [diagram](./2026/Elaret_2026_01.jpg) |
 | [CLAUDE.md](./CLAUDE.md) | Arbetsregler: begrepp, perioder, källor och arbetsgång |
 
-## Tre ställen som heter Elenergi
+## Tre ställen för Elenergi
 
-| | Mappen Elenergi | Repot Elenergi på GitHub | Claude-projektet Elenergi |
+| | Mappen Elenergi | Repot Elenergi på GitHub | Claude-projektet [Elenergi (Claude moln projekt)](https://claude.ai/project/01a288b1-d10f-74bb-a281-163d75d664e0) |
 |---|---|---|---|
 | **Var** | På Kents dator | På github.com | På Kents Claude-konto, i molnet |
 | **Vad** | Filerna som redigeras, och hela versionshistoriken (git) i den dolda undermappen `.git` | En kopia av filerna och historiken, så som de såg ut vid senaste push | Chattar, projektinstruktioner, dokument och minne |
@@ -38,7 +38,7 @@ Redigera och spara  →  commit              →  push
 
 1. **I Cursor:** stämmer den öppnade mappen med den lokala sökvägen under Repo?
 2. **På GitHub:** står det `kentlundgren/Elenergi` överst, och är grenen `main`?
-3. **I Claude:** står projektet Elenergi vid chatten, och är rätt mapp kopplad?
+3. **I Claude:** står projektet *Elenergi (Claude moln projekt)* vid chatten, och är rätt mapp kopplad?
 
 ## Repo
 
